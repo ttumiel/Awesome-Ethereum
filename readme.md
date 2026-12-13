@@ -123,6 +123,7 @@ The Ideas behind the Ethereum Project.
 - [Etherchain](https://www.etherchain.org/) - Ethereum block explorer.
 - [Enjinx](https://enjinx.io/) - Ethereum block explorer, that also nicely visualizes assets and tokens.
 - [Blockchair](https://blockchair.com/ethereum/) - Multi block explorer with nice charts.
+- [Holosol](https://holosol.xyz/) - Sovereign 14-chain HTTP 402 (x402 v2) SuperRPC (13 local E8 EVM shards + Solana), Streamable HTTP MCP server (`https://holosol.xyz/mcp`), and 10-origin verifiable on-chain EV arena (`https://holosol.xyz/api/x402/arena`) with zero API keys and open-source Rust/MIT tooling ([GitHub](https://github.com/staccDOTsol/holosol-iaas)).
 
 ## Protocols
 
